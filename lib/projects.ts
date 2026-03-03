@@ -32,6 +32,16 @@ export const projects: Project[] = [
     ctaLabel: "Try Duck Commit",
   },
   {
+    slug: "vorn-voice",
+    name: "Vorn Voice",
+    tagline: "Local-first speech-to-text powered by Whisper",
+    description:
+      "Vorn Voice captures speech and transcribes it in real time using Whisper, with processing kept fully local for privacy and low latency.",
+    tech: ["Speech to Text", "Whisper", "Local First"],
+    href: "https://vorn.judemakes.dev/",
+    ctaLabel: "Open Vorn Voice",
+  },
+  {
     slug: "rep-board",
     name: "Rep Board",
     tagline: "A competitive training app with live-style leaderboards",

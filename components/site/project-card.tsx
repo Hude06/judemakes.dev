@@ -1,4 +1,4 @@
-import { ArrowUpRight, Terminal, Trophy, Users } from "lucide-react";
+import { ArrowUpRight, Mic, Terminal, Trophy, Users } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -15,6 +15,7 @@ import type { Project } from "@/lib/projects";
 const iconBySlug = {
   dumpster: Users,
   "duck-commit": Terminal,
+  "vorn-voice": Mic,
   "rep-board": Trophy,
 } as const;
 
